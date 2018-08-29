@@ -1,6 +1,7 @@
 Welcome to the __Let's Go Fish!__ wiki!
 
 This is also a wiki page for my other apps too.
+* Matrix Calculator
 * Panoramic Wallpapers
 * MemoFish!
 
