@@ -31,7 +31,7 @@ Get the Moonstone
 ![Let's Learn ABC](https://github.com/mjunaidi/gofish/blob/master/images/icon.png?raw=true)
 
 ### [Ayo Belajar ABC](https://www.thinkertech.io/ayo-belajar-abc)
-![Ayo Belajar ABC](https://github.com/mjunaidi/gofish/blob/master/images/icon-ayo-belajar-abc.png?raw=true)
+![Ayo Belajar ABC](https://github.com/mjunaidi/gofish/blob/master/images/Icon-152.png?raw=true)
 
 </div>
 
